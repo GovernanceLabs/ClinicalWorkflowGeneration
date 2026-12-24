@@ -15,5 +15,5 @@ data/leak_report.txt lists any known name that survived. It must say "no product
 pip install -r manuscripts/analysis/requirements.txt
 python manuscripts/analysis/anonymize.py     # needs the private evaluations/ folder and the repo's own src/
 python manuscripts/analysis/analyze.py       # needs only manuscripts/data/
-analyze.py has fixed seeds. analysis/results/ is its output.
 ```
+analyze.py has fixed seeds. analysis/results/ is its output.
